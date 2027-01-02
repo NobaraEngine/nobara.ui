@@ -1,5 +1,10 @@
 # NobaraUI
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
+  <img alt="NobaraUI" src="assets/logo-light.png" width="280">
+</picture>
+
 This repository is for NobaraUI, the game user interface of
 [Nobara](https://github.com/NobaraEngine/nobara.engine), a modular voxel game engine.
 
@@ -28,3 +33,5 @@ Outside contributions are not accepted. The repository is public to be read.
 ## License
 
 [Mozilla Public License 2.0](LICENSE).
+
+The license grants no right to the Nobara name or logo.
